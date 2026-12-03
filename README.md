@@ -158,10 +158,10 @@ protection, DRM and digital signatures are handled.
 
 ## Project status
 
-exploderino is beta software (version 0.x) and follows
-[Semantic Versioning](https://semver.org/). Until 1.0, a minor release may change the command
-line, JSON output, Python API or manifest format; the [changelog][changelog] lists every
-change.
+exploderino is stable and follows [Semantic Versioning](https://semver.org/). Its public
+interface is the command line, the JSON output, the Python API and the manifest format: patch
+releases fix bugs, minor releases add features without breaking that interface, and only a new
+major version changes it incompatibly. The [changelog][changelog] lists every change.
 
 ## Contributing
 
