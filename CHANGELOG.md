@@ -7,6 +7,14 @@ project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [1.0.1] - 2026-12-03
+
+### Security
+
+- The Docker image installs lxml 6.2.1 (was 6.2.0), which fixes crashes in `iterparse()` and
+  `XMLPullParser` that the security fixes in lxml 6.2.0 missed. exploderino parses with
+  `etree.fromstring()` and uses neither, so this is a precaution.
+
 ## [1.0.0] - 2026-12-02
 
 First release.
@@ -37,5 +45,6 @@ First release.
   provenance, publishes the package on PyPI once the repository is public, and creates the
   GitHub release.
 
-[Unreleased]: https://github.com/ChickenWorks/exploderino/compare/v1.0.0...HEAD
+[Unreleased]: https://github.com/ChickenWorks/exploderino/compare/v1.0.1...HEAD
+[1.0.1]: https://github.com/ChickenWorks/exploderino/compare/v1.0.0...v1.0.1
 [1.0.0]: https://github.com/ChickenWorks/exploderino/releases/tag/v1.0.0

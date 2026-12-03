@@ -56,7 +56,7 @@ embedded document.
 ```json
 {
   "tool": "exploderino",
-  "tool_version": "1.0.0",
+  "tool_version": "1.0.1",
   "manifest_version": 1,
   "source": { "name": "deck.pptx", "size": 12325221, "sha256": "6638…" },
   "format": "zip",

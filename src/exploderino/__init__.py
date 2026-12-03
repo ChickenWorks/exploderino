@@ -1,6 +1,6 @@
 """Explode documents into directories of readable files and implode them back."""
 
-__version__ = "1.0.0"
+__version__ = "1.0.1"
 
 from .core import (
     DEFAULT_MAX_SIZE,
