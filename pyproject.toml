@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "exploderino"
-version = "1.0.1"
+version = "1.0.2"
 description = "Turn Office, OpenDocument, EPUB and XPS documents into directories of readable XML, and back again."
 readme = "README.md"
 license = "Apache-2.0"

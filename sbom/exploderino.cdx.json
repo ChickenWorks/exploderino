@@ -2,9 +2,9 @@
   "bomFormat": "CycloneDX",
   "specVersion": "1.5",
   "version": 1,
-  "serialNumber": "urn:uuid:07aef378-efab-43c3-9b79-af9e6060ae2a",
+  "serialNumber": "urn:uuid:99b79b1a-46b1-40c5-9159-d59a2adb1960",
   "metadata": {
-    "timestamp": "2026-12-03T17:02:53.423610000Z",
+    "timestamp": "2026-12-03T18:36:29.627004000Z",
     "tools": [
       {
         "vendor": "Astral Software Inc.",
@@ -14,9 +14,9 @@
     ],
     "component": {
       "type": "library",
-      "bom-ref": "exploderino-1@1.0.1",
+      "bom-ref": "exploderino-1@1.0.2",
       "name": "exploderino",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "properties": [
         {
           "name": "uv:package:is_project_root",
@@ -1637,7 +1637,7 @@
   ],
   "dependencies": [
     {
-      "ref": "exploderino-1@1.0.1",
+      "ref": "exploderino-1@1.0.2",
       "dependsOn": [
         "lxml-2@6.2.1",
         "olefile-3@0.47"

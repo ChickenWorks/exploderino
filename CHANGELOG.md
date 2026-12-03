@@ -7,6 +7,8 @@ project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [1.0.2] - 2026-12-03
+
 ### Changed
 
 - The README introduction explains why rebuilding a document is the hard part, and what
@@ -53,6 +55,7 @@ First release.
   provenance, publishes the package on PyPI once the repository is public, and creates the
   GitHub release.
 
-[Unreleased]: https://github.com/ChickenWorks/exploderino/compare/v1.0.1...HEAD
+[Unreleased]: https://github.com/ChickenWorks/exploderino/compare/v1.0.2...HEAD
+[1.0.2]: https://github.com/ChickenWorks/exploderino/compare/v1.0.1...v1.0.2
 [1.0.1]: https://github.com/ChickenWorks/exploderino/compare/v1.0.0...v1.0.1
 [1.0.0]: https://github.com/ChickenWorks/exploderino/releases/tag/v1.0.0
