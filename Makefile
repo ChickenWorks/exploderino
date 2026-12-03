@@ -77,7 +77,8 @@ require-%:
 # The help text is printed by one shell, because starting a shell per line is slow when
 # security software inspects every new process
 define HELP_HEAD
-exploderino: explode documents into directories of files and implode them back
+exploderino: turn Office, OpenDocument, EPUB and XPS documents into directories of readable XML,
+and back again
 
 Usage: make <target> [VARIABLE=value ...]
 

@@ -19,7 +19,7 @@ RUN uv export --frozen --no-dev --extra ole --format cyclonedx1.5 --preview-feat
 FROM python:3.15-slim
 ARG VERSION=dev
 LABEL org.opencontainers.image.title="exploderino" \
-      org.opencontainers.image.description="Explode Office, OpenDocument, EPUB and XPS documents into directories of readable XML, and implode them back." \
+      org.opencontainers.image.description="Turn Office, OpenDocument, EPUB and XPS documents into directories of readable XML, and back again." \
       org.opencontainers.image.version="$VERSION" \
       org.opencontainers.image.licenses="Apache-2.0" \
       org.opencontainers.image.source="https://github.com/ChickenWorks/exploderino" \

@@ -7,6 +7,14 @@ project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Changed
+
+- The README introduction explains why rebuilding a document is the hard part, and what
+  exploderino doesn't do.
+- The package description, `exploderino --help` and `make help` describe exploderino in the
+  same words: "Turn Office, OpenDocument, EPUB and XPS documents into directories of readable
+  XML, and back again."
+
 ## [1.0.1] - 2026-12-03
 
 ### Security

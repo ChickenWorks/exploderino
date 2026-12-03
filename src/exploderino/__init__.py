@@ -1,4 +1,4 @@
-"""Explode documents into directories of readable files and implode them back."""
+"""Turn Office, OpenDocument, EPUB and XPS documents into directories of readable XML, and back again."""
 
 __version__ = "1.0.1"
 

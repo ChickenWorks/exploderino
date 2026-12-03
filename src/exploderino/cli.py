@@ -43,8 +43,9 @@ def _size(text: str) -> int:
 def _build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="exploderino",
-        description="Explode documents (docx, xlsx, pptx, odt, epub, xps, ...) into directories and "
-        "implode them back. Without a command, documents are exploded and exploded directories imploded.",
+        description="Turn Office, OpenDocument, EPUB and XPS documents into directories of readable "
+        "XML, and back again. Without a command, documents are exploded and exploded directories "
+        "imploded.",
         # Abbreviations like --js would stop the default command from being inserted
         allow_abbrev=False,
     )
