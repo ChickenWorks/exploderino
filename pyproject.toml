@@ -1,0 +1,89 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "exploderino"
+version = "1.0.0"
+description = "Explode Office, OpenDocument, EPUB and XPS documents into directories of readable XML, and implode them back."
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+authors = [{ name = "Chicken Works" }]
+requires-python = ">=3.9"
+dependencies = ["lxml>=5.0"]
+keywords = [
+    "docx", "xlsx", "pptx", "vsdx", "odt", "ods", "odp", "epub", "xps",
+    "office", "opendocument", "ooxml", "xml", "zip", "pretty-print", "git", "diff",
+]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Operating System :: MacOS",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: 3.15",
+    "Topic :: Office/Business :: Office Suites",
+    "Topic :: Text Processing :: Markup :: XML",
+    "Topic :: Utilities",
+    "Typing :: Typed",
+]
+
+[project.urls]
+Homepage = "https://github.com/ChickenWorks/exploderino"
+Documentation = "https://github.com/ChickenWorks/exploderino/tree/main/docs"
+Repository = "https://github.com/ChickenWorks/exploderino"
+Issues = "https://github.com/ChickenWorks/exploderino/issues"
+Changelog = "https://github.com/ChickenWorks/exploderino/blob/main/CHANGELOG.md"
+
+[project.optional-dependencies]
+ole = ["olefile>=0.46"]
+
+[project.scripts]
+exploderino = "exploderino.cli:main"
+
+[dependency-groups]
+dev = [
+    "pytest>=7",
+    "python-docx>=1.1",
+    "python-pptx>=0.6.23",
+    "openpyxl>=3.1",
+    "olefile>=0.46",
+    "odfpy>=1.4",
+    "msoffcrypto-tool>=5.4",
+    "ruff>=0.6",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/exploderino"]
+
+[tool.hatch.build.targets.sdist]
+# docs/ and the top-level guides are included because tests/test_docs.py checks them
+include = [
+    "src/", "tests/", "docs/", "README.md", "CHANGELOG.md", "CONTRIBUTING.md", "SECURITY.md",
+    "CODE_OF_CONDUCT.md", "LICENSE", "NOTICE", "pyproject.toml", "uv.lock",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py39"
+
+[tool.ruff.lint]
+select = ["E", "W", "F", "I", "B", "UP", "SIM", "RUF"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/builders.py" = ["E501"]  # long lines of literal XML test data
+
+[tool.ruff.lint.isort]
+known-first-party = ["exploderino"]
+known-local-folder = ["builders"]

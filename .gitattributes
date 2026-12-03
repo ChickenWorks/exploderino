@@ -1,0 +1,5 @@
+* text=auto eol=lf
+
+# Generated files: collapsed in diffs and excluded from language statistics
+uv.lock linguist-generated=true
+sbom/*.json linguist-generated=true

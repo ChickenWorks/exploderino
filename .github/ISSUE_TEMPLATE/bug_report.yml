@@ -1,0 +1,48 @@
+name: Bug report
+description: Something doesn't work as documented
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please don't attach confidential documents. If a document triggers the bug, try to
+        reproduce it with a small file you can share, or describe its structure instead.
+        To report a security vulnerability, see SECURITY.md instead of opening an issue.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: The command you ran, what you expected, and what happened instead.
+      placeholder: |
+        exploderino deck.pptx
+        ...
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Output
+      description: Full output, including any warning or error messages.
+      render: text
+  - type: input
+    id: version
+    attributes:
+      label: exploderino version
+      description: Output of `exploderino --version`
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: OS, Python version, and how you run it (installed, `uv run`, Docker or make)
+    validations:
+      required: true
+  - type: dropdown
+    id: verify
+    attributes:
+      label: Does `exploderino verify` pass on the original document?
+      options:
+        - "Yes"
+        - "No"
+        - Not applicable / didn't try
