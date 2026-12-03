@@ -5,14 +5,17 @@
 [![Python versions](https://img.shields.io/pypi/pyversions/exploderino)](https://pypi.org/project/exploderino/)
 [![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue)][license]
 
-Turn documents into ordinary directories of files, and turn those directories back into
-working documents.
+Word, Excel, PowerPoint, Visio, OpenDocument, EPUB and XPS files are ZIP archives of XML
+underneath. Unzipping one is easy; getting back a document that still opens after you edit it
+is not. exploderino unpacks a document into an ordinary directory, indents the XML only where
+that can't change the text, keeps signed parts byte for byte, and records everything needed
+to rebuild the archive: part order, compression and timestamps.
 
-Word, Excel, PowerPoint, Visio, OpenDocument, EPUB and XPS files are ZIP archives of XML,
-images and other parts. exploderino unpacks them into a directory with readable, indented
-XML, so other tools can work on the parts directly: `grep`, `sed`, `git diff`, `jq`, XML
-processors, linters, scripts or AI agents. When you're done, it packs the directory back into
-a valid document. With no edits, every part comes back with exactly the same content.
+Edit the parts with any tool you like, such as `grep`, `sed`, `git diff`, XSLT, a script or an
+AI agent, and exploderino packs them back into a valid document. `exploderino verify` checks,
+before you rely on it, that an unedited round trip gives back every part's content unchanged.
+exploderino isn't a document editor: it doesn't update the cross-references between parts, so
+keeping them consistent after structural edits is up to you (see [limitations][limitations]).
 
 ```
 deck.pptx  ──explode──▶  deck.pptx.exploded/
@@ -44,8 +47,6 @@ hard part:
   exploderino keeps signed parts byte for byte, so an unedited round trip stays valid.
 - **Documents from elsewhere can be hostile.** exploderino rejects path traversal,
   decompression bombs and XML entity attacks, and never runs macros.
-
-`exploderino verify` proves the round trip for any document before you build on it.
 
 ## Features
 
@@ -188,6 +189,7 @@ exploderino is licensed under the [Apache License 2.0][license]. Copyright 2026 
 [guide]: https://github.com/ChickenWorks/exploderino/blob/main/docs/guide.md
 [how]: https://github.com/ChickenWorks/exploderino/blob/main/docs/how-it-works.md
 [license]: https://github.com/ChickenWorks/exploderino/blob/main/LICENSE
+[limitations]: https://github.com/ChickenWorks/exploderino/blob/main/docs/how-it-works.md#limitations
 [makefile]: https://github.com/ChickenWorks/exploderino/blob/main/docs/makefile.md
 [safety]: https://github.com/ChickenWorks/exploderino/blob/main/docs/safety.md
 [sbom]: https://github.com/ChickenWorks/exploderino/blob/main/docs/sbom.md
